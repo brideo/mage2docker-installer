@@ -1,5 +1,9 @@
 #Magento 2 Installer
 
+> [!WARNING]
+> **Deprecated:** this repository is no longer maintained. Issues and pull requests will not be reviewed.
+
+
 ![Installer Example](https://dl.dropboxusercontent.com/u/42656369/Screen%20Shot%202016-02-05%20at%2009.15.05.png)
 
 I have read a lot of people are having issues installing Magento 2 within the community, the point of this tool is to make it quick and painless to quickly get a new Magento 2 project going. This is currently in the BETA phase and I will be releasing a new version which accepts more parameters so you can change your database credentials and stuff.
